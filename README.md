@@ -1,5 +1,7 @@
 # Projeto-de-Estudo-Fundamentos-e-Pr-ticas-de-An-lise-de-Dados
 
+https://notebooklm.google.com/notebook/0aefcc6c-e73c-41aa-a03b-16308067958e
+
 # 📊 NotebookLM — Assistente de Análise de Dados
 
 ## Sobre este NotebookLM
